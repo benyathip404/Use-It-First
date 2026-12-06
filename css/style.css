@@ -1,0 +1,557 @@
+/* ===== ฟอนต์และตั้งค่าพื้นฐาน ===== */
+/* เครื่องหมาย*คือUniversal Selector เลือกทุกแท็กทุกองค์ประกอบทั้งหมดบนหน้าเว็บ*/
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Prompt', sans-serif;
+    background-color: #F6FAF7; /* พื้นหลังขาวอมเขียวอ่อน สบายตา */
+    color: #354F41;
+    line-height: 1.6;
+}
+
+/* ===== แถบเมนูด้านบน (Header) ===== */
+.navbar {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E2EFE7;
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #2F6F4E;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.brand img {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #4A6B58;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.92rem;
+    transition: 0.2s;
+}
+
+.nav-menu a:hover {
+    background-color: #E3F3EA;
+    color: #2F6F4E;
+}
+
+/* ===== กล่องเนื้อหาตรงกลาง ===== */
+.container {
+    max-width: 960px;
+    margin: 28px auto;
+    padding: 0 18px;
+}
+
+.page-title {
+    font-size: 1.6rem;
+    color: #2F6F4E;
+    margin-bottom: 6px;
+}
+
+.page-subtitle {
+    color: #6B8576;
+    font-size: 0.95rem;
+    margin-bottom: 22px;
+}
+
+/* ===== หน้า Home: กล่องสรุปตัวเลข ===== */
+.stat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.stat-card {
+    background: #FFFFFF;
+    border: 1px solid #E2EFE7;
+    border-radius: 16px;
+    padding: 18px;
+    text-align: center;
+    text-decoration: none;
+    display: block;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(47, 111, 78, 0.08);
+}
+.stat-card.pastel-green { background-color: #E9F7EF; }
+.stat-card.pastel-yellow { background-color: #FFF9E6; }
+.stat-card.pastel-pink { background-color: #FDEEEF; }
+
+.stat-label {
+    font-size: 0.9rem;
+    color: #5C7466;
+}
+
+.stat-number {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #2F6F4E;
+    margin-top: 4px;
+}
+
+/* ===== แถบค้นหา (หน้า Pantry) ===== */
+.search-bar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 22px;
+    flex-wrap: wrap;
+}
+
+.search-bar input,
+.search-bar select {
+    padding: 10px 14px;
+    border: 1px solid #CFE3D7;
+    border-radius: 12px;
+    background: #FFFFFF;
+    font-family: inherit;
+    font-size: 0.95rem;
+}
+
+.search-bar input {
+    flex: 1;
+    min-width: 180px;
+}
+
+/* ===== การ์ดรายการอาหาร (หน้า Pantry / Expiring / Home) ===== */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 18px;
+    margin-bottom: 28px;
+}
+
+.food-card {
+    background: #FFFFFF;
+    border: 1px solid #E2EFE7;
+    border-radius: 16px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.food-card img {
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    background-color: #EDF6F0;
+}
+
+.food-card h3 {
+    font-size: 1.05rem;
+    margin: 8px 0 6px;
+    color: #2B4738;
+}
+
+.food-meta {
+    font-size: 0.88rem;
+    color: #6B8576;
+    margin-bottom: 14px;
+}
+
+/* ===== ป้ายสถานะวันหมดอายุ (Badge) ===== */
+.badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    width: fit-content;
+}
+
+.badge-fresh { background-color: #D8F3E2; color: #256041; }
+.badge-soon { background-color: #FFF3CD; color: #856404; }
+.badge-danger { background-color: #FDE2E4; color: #B42318; }
+
+/* ===== ปุ่มกด ===== */
+.btn-group {
+    display: flex;
+    gap: 8px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 9px 16px;
+    border: none;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-primary {
+    background-color: #8FCFA9;
+    color: #1F4E35;
+    font-weight: 500;
+}
+
+.btn-primary:hover {
+    background-color: #79C297;
+}
+
+.btn-used {
+    background-color: #DFF4E7;
+    color: #256041;
+    flex: 1;
+}
+
+.btn-used:hover {
+    background-color: #C7EAD5;
+}
+
+.btn-bin {
+    background-color: #FDE8E8;
+    color: #B42318;
+}
+
+.btn-bin:hover {
+    background-color: #FAD2D2;
+}
+
+/* ===== ฟอร์มเพิ่มอาหาร (หน้า Add Item) ===== */
+.form-card {
+    background: #FFFFFF;
+    border: 1px solid #E2EFE7;
+    border-radius: 18px;
+    padding: 24px;
+    max-width: 520px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.92rem;
+    font-weight: 500;
+    margin-bottom: 6px;
+    color: #354F41;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #CFE3D7;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    background: #FCFDFC;
+}
+
+.upload-box {
+    border: 2px dashed #B8E0C8;
+    border-radius: 14px;
+    padding: 16px;
+    text-align: center;
+    background-color: #F8FCF9;
+}
+
+.upload-preview {
+    max-width: 100%;
+    max-height: 180px;
+    border-radius: 10px;
+    margin-top: 10px;
+    display: none;
+    object-fit: cover;
+}
+
+/* ===== หน้า History: กล่องคะแนนและตาราง ===== */
+.score-card {
+    background-color: #E9F7EF;
+    border: 1px solid #CBEAD8;
+    border-radius: 18px;
+    padding: 24px;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.score-percent {
+    font-size: 2.6rem;
+    font-weight: 600;
+    color: #2F6F4E;
+    margin: 6px 0;
+}
+
+.table-box {
+    background: #FFFFFF;
+    border: 1px solid #E2EFE7;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 13px 16px;
+    text-align: left;
+    border-bottom: 1px solid #EEF5F0;
+    font-size: 0.93rem;
+}
+
+th {
+    background-color: #EBF6EF;
+    color: #2F6F4E;
+    font-weight: 500;
+}
+
+/* ===== หัวข้อย่อย & กล่องข้อความว่าง ===== */
+.section-title {
+    font-size: 1.15rem;
+    margin: 22px 0 12px;
+    color: #2F6F4E;
+}
+
+.empty-box {
+    background: #FFFFFF;
+    border: 1px solid #E2EFE7;
+    border-radius: 14px;
+    padding: 20px;
+    text-align: center;
+    color: #7A9385;
+    margin-bottom: 20px;
+}
+
+/* ===== ส่วนท้ายเว็บ (Footer) ===== */
+.footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 1px solid #E2EFE7;
+    color: #7A9385;
+    font-size: 0.85rem;
+    background: #FFFFFF;
+}
+
+
+
+/* ===== Use Item Page =======  */
+.use-page-wrap {
+    max-width: 540px;
+    margin: 0 auto;
+}
+
+.use-note-box {
+    background: #F6FAF7;
+    border: 1.5px solid #B8E0C8;
+    color: #2d4a39;
+    padding: 12px 16px;
+    border-radius: 16px;
+    font-size: 0.92rem;
+    margin-bottom: 18px;
+}
+
+.use-card {
+    background: #ffffff;
+    border: 1.5px solid #e6f2eb;
+    border-radius: 24px;
+    padding: 22px;
+    box-shadow: 0 8px 24px rgba(120, 165, 138, 0.08);
+}
+
+.food-preview-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: #F6FAF7;
+    padding: 14px;
+    border-radius: 18px;
+    margin-bottom: 20px;
+}
+
+.food-preview-img {
+    width: 84px;
+    height: 84px;
+    border-radius: 16px;
+    object-fit: cover;
+    background: #e5f3ea;
+    flex-shrink: 0;
+    border: 1.5px solid #d2eadb;
+}
+
+.food-preview-placeholder {
+    width: 84px;
+    height: 84px;
+    border-radius: 16px;
+    background: #e5f3ea;
+    color: #4c7c60;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    font-weight: 500;
+    flex-shrink: 0;
+}
+
+.food-preview-title {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #1f3327;
+    margin: 0 0 4px 0;
+}
+
+.food-preview-sub {
+    font-size: 0.9rem;
+    color: #5b7365;
+    margin: 0;
+}
+
+.use-section-label {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #263d30;
+    margin-bottom: 10px;
+}
+
+.mode-options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.mode-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border: 1.5px solid #dcebe2;
+    border-radius: 16px;
+    background: #ffffff;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    width: auto;
+}
+
+.mode-option:hover {
+    background: #F6FAF7;
+    border-color: #9cd1b2;
+}
+
+.mode-option input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    accent-color: #5aa87c;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+.mode-text {
+    font-size: 0.95rem;
+    color: #263d30;
+    line-height: 1.35;
+}
+
+.qty-box {
+    background: #F6FAF7;
+    padding: 14px;
+    border-radius: 16px;
+    margin-bottom: 20px;
+}
+
+.qty-box input[type="number"] {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 11px 14px;
+    border-radius: 12px;
+    border: 1.5px solid #cde3d6;
+    background: #ffffff;
+    font-family: inherit;
+    font-size: 1rem;
+    color: #1f3327;
+}
+
+.use-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.btn-confirm-use {
+    flex: 1;
+    background: #8fd1ab;
+    color: #183524;
+    border: none;
+    border-radius: 14px;
+    padding: 12px 18px;
+    font-family: inherit;
+    font-size: 0.98rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.btn-confirm-use:hover {
+    background: #79c499;
+}
+
+.btn-cancel-use {
+    padding: 12px 18px;
+    border-radius: 14px;
+    border: 1.5px solid #d6e4dc;
+    background: #ffffff;
+    color: #556b5e;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.btn-cancel-use:hover {
+    background: #f3f7f5;
+}
+
+.alert-err {
+    background: #fff2f2;
+    border: 1px solid #f7c6c6;
+    color: #b42318;
+    padding: 10px 14px;
+    border-radius: 14px;
+    margin-bottom: 14px;
+    font-size: 0.9rem;
+}
