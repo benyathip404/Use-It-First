@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Use It First</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="index.html" class="brand">
+        <img src="image/logo.jpg" alt="Use It First Logo">
+        <span>Use It First</span>
+    </a>
+
+    <ul class="nav-menu">
+        <li><a href="index.html">หน้าบ้าน</a></li>
+        <li><a href="pantry.html">ตู้เย็นของฉัน</a></li>
+        <li><a href="add_item.html">เพิ่มรายการ</a></li>
+        <li><a href="expiring.html">จะหมดอายุแล้ว</a></li>
+        <li><a href="history.html">ประวัติ</a></li>
+        <li><a href="proflie.html">โปรไฟล์</a></li>
+    </ul>
+</nav>
+
+<main class="container">
+<h1 class="page-title">ใกล้หมดอายุรึยังนะ?</h1>
+<p class="page-subtitle">เช็กของที่ใกล้หมดอายุเรียงตามความเร่งด่วน</p>
+
+<h2 class="section-title">หมดอายุแล้ว (1)</h2>
+<div class="card-grid">
+    <div class="food-card">
+        <div>
+            <span class="badge badge-danger">เลยกำหนด 2 วัน</span>
+            <h3>กุ้ง</h3>
+            <p class="food-meta">จำนวน: 2 ชิ้น</p>
+        </div>
+        <a href="action.html?type=expired&id=10" class="btn btn-bin">ทิ้ง</a>
+    </div>
+</div>
+
+<h2 class="section-title">ควรรีบใช้ใน 1–3 วัน (1)</h2>
+<div class="card-grid">
+    <div class="food-card">
+        <div>
+            <span class="badge badge-soon">เหลือ 0 วัน</span>
+            <h3>เค้กสตอร์เบอร์รี่</h3>
+            <p class="food-meta">จำนวน: 1 ชิ้น</p>
+        </div>
+        <a href="use_item.html?type=used&id=19" class="btn btn-used">ใช้หมดแล้ว</a>
+    </div>
+</div>
+
+<h2 class="section-title">ใกล้หมดอายุใน 4–7 วัน (1)</h2>
+<div class="card-grid">
+    <div class="food-card">
+        <div>
+            <span class="badge badge-fresh">เหลือ 5 วัน</span>
+            <h3>น่องไก่</h3>
+            <p class="food-meta">จำนวน: 1 แพ็ก</p>
+        </div>
+        <a href="use_item.html?type=used&id=18" class="btn btn-used">ใช้หมดแล้ว</a>
+    </div>
+</div>
+
+</main>
+
+<footer class="footer">
+    Use It First — ก่อนหมดอายุ ใช้ให้คุ้มนะจ้ะ!
+</footer>
+
+</body>
+</html>

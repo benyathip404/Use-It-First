@@ -1,6 +1,4 @@
-/* ===== ฟอนต์และตั้งค่าพื้นฐาน ===== */
-/* เครื่องหมาย*คือUniversal Selector เลือกทุกแท็กทุกองค์ประกอบทั้งหมดบนหน้าเว็บ*/
-
+/* ===== ตั้งค่าพื้นฐาน ===== */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -9,15 +7,15 @@
 
 body {
     font-family: 'Prompt', sans-serif;
-    background-color: #F6FAF7; /* พื้นหลังขาวอมเขียวอ่อน สบายตา */
-    color: #354F41;
+    background-color: #F6FAF7;
+    color: #2B4738;
     line-height: 1.6;
 }
 
-/* ===== แถบเมนูด้านบน (Header) ===== */
+/* ===== แถบเมนูด้านบน ===== */
 .navbar {
     background-color: #FFFFFF;
-    border-bottom: 1px solid #E2EFE7;
+    border-bottom: 1px solid #D8E8DF;
     padding: 12px 24px;
     display: flex;
     justify-content: space-between;
@@ -31,15 +29,15 @@ body {
     align-items: center;
     gap: 10px;
     text-decoration: none;
-    color: #2F6F4E;
+    color: #256041;
     font-weight: 600;
-    font-size: 1.2rem;
+    font-size: 1.15rem;
 }
 
 .brand img {
     width: 36px;
     height: 36px;
-    border-radius: 10px;
+    border-radius: 8px;
     object-fit: cover;
 }
 
@@ -52,73 +50,66 @@ body {
 
 .nav-menu a {
     text-decoration: none;
-    color: #4A6B58;
-    padding: 6px 14px;
-    border-radius: 20px;
+    color: #3D5E4C;
+    padding: 6px 12px;
+    border-radius: 8px;
     font-size: 0.92rem;
-    transition: 0.2s;
 }
 
 .nav-menu a:hover {
-    background-color: #E3F3EA;
-    color: #2F6F4E;
+    background-color: #E6F3EC;
 }
 
-/* ===== กล่องเนื้อหาตรงกลาง ===== */
+/* ===== กล่องเนื้อหาหลัก ===== */
 .container {
     max-width: 960px;
-    margin: 28px auto;
-    padding: 0 18px;
+    margin: 24px auto;
+    padding: 0 16px;
 }
 
 .page-title {
-    font-size: 1.6rem;
-    color: #2F6F4E;
-    margin-bottom: 6px;
+    font-size: 1.5rem;
+    color: #256041;
+    margin-bottom: 4px;
 }
 
 .page-subtitle {
-    color: #6B8576;
+    color: #5E7869;
     font-size: 0.95rem;
-    margin-bottom: 22px;
+    margin-bottom: 20px;
 }
 
-/* ===== หน้า Home: กล่องสรุปตัวเลข ===== */
+/* ===== กล่องสรุปตัวเลข (หน้า Home) ===== */
 .stat-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 16px;
-    margin-bottom: 28px;
+    gap: 14px;
+    margin-bottom: 24px;
 }
 
 .stat-card {
-    background: #FFFFFF;
-    border: 1px solid #E2EFE7;
-    border-radius: 16px;
-    padding: 18px;
+    background-color: #FFFFFF;
+    border: 1px solid #D8E8DF;
+    border-radius: 12px;
+    padding: 16px;
     text-align: center;
     text-decoration: none;
     display: block;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.stat-card:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 16px rgba(47, 111, 78, 0.08);
-}
 .stat-card.pastel-green { background-color: #E9F7EF; }
 .stat-card.pastel-yellow { background-color: #FFF9E6; }
 .stat-card.pastel-pink { background-color: #FDEEEF; }
 
 .stat-label {
     font-size: 0.9rem;
-    color: #5C7466;
+    color: #4F695A;
 }
 
 .stat-number {
-    font-size: 2rem;
+    font-size: 1.8rem;
     font-weight: 600;
-    color: #2F6F4E;
+    color: #256041;
     margin-top: 4px;
 }
 
@@ -126,16 +117,16 @@ body {
 .search-bar {
     display: flex;
     gap: 10px;
-    margin-bottom: 22px;
+    margin-bottom: 20px;
     flex-wrap: wrap;
 }
 
 .search-bar input,
 .search-bar select {
-    padding: 10px 14px;
-    border: 1px solid #CFE3D7;
-    border-radius: 12px;
-    background: #FFFFFF;
+    padding: 9px 12px;
+    border: 1px solid #C6DDD0;
+    border-radius: 8px;
+    background-color: #FFFFFF;
     font-family: inherit;
     font-size: 0.95rem;
 }
@@ -145,18 +136,18 @@ body {
     min-width: 180px;
 }
 
-/* ===== การ์ดรายการอาหาร (หน้า Pantry / Expiring / Home) ===== */
+/* ===== การ์ดรายการอาหาร ===== */
 .card-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
-    gap: 18px;
-    margin-bottom: 28px;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
 }
 
 .food-card {
-    background: #FFFFFF;
-    border: 1px solid #E2EFE7;
-    border-radius: 16px;
+    background-color: #FFFFFF;
+    border: 1px solid #D8E8DF;
+    border-radius: 12px;
     padding: 14px;
     display: flex;
     flex-direction: column;
@@ -165,30 +156,30 @@ body {
 
 .food-card img {
     width: 100%;
-    height: 155px;
+    height: 150px;
     object-fit: cover;
-    border-radius: 12px;
-    margin-bottom: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
     background-color: #EDF6F0;
 }
 
 .food-card h3 {
     font-size: 1.05rem;
-    margin: 8px 0 6px;
-    color: #2B4738;
+    margin: 6px 0;
+    color: #254031;
 }
 
 .food-meta {
     font-size: 0.88rem;
-    color: #6B8576;
-    margin-bottom: 14px;
+    color: #5E7869;
+    margin-bottom: 12px;
 }
 
-/* ===== ป้ายสถานะวันหมดอายุ (Badge) ===== */
+/* ===== ป้ายสถานะวันหมดอายุ ===== */
 .badge {
     display: inline-block;
-    padding: 4px 12px;
-    border-radius: 20px;
+    padding: 3px 10px;
+    border-radius: 999px;
     font-size: 0.8rem;
     font-weight: 500;
     width: fit-content;
@@ -206,25 +197,20 @@ body {
 
 .btn {
     display: inline-block;
-    padding: 9px 16px;
-    border: none;
-    border-radius: 12px;
+    padding: 8px 14px;
+    border: 1px solid transparent;
+    border-radius: 8px;
     font-family: inherit;
     font-size: 0.9rem;
     text-decoration: none;
     text-align: center;
     cursor: pointer;
-    transition: 0.2s;
 }
 
 .btn-primary {
     background-color: #8FCFA9;
-    color: #1F4E35;
+    color: #1B432D;
     font-weight: 500;
-}
-
-.btn-primary:hover {
-    background-color: #79C297;
 }
 
 .btn-used {
@@ -233,31 +219,23 @@ body {
     flex: 1;
 }
 
-.btn-used:hover {
-    background-color: #C7EAD5;
-}
-
 .btn-bin {
     background-color: #FDE8E8;
     color: #B42318;
 }
 
-.btn-bin:hover {
-    background-color: #FAD2D2;
-}
-
-/* ===== ฟอร์มเพิ่มอาหาร (หน้า Add Item) ===== */
+/* ===== ฟอร์มเพิ่มอาหาร ===== */
 .form-card {
-    background: #FFFFFF;
-    border: 1px solid #E2EFE7;
-    border-radius: 18px;
-    padding: 24px;
+    background-color: #FFFFFF;
+    border: 1px solid #D8E8DF;
+    border-radius: 12px;
+    padding: 20px;
     max-width: 520px;
     margin: 0 auto;
 }
 
 .form-group {
-    margin-bottom: 16px;
+    margin-bottom: 14px;
 }
 
 .form-group label {
@@ -265,59 +243,58 @@ body {
     font-size: 0.92rem;
     font-weight: 500;
     margin-bottom: 6px;
-    color: #354F41;
 }
 
 .form-group input,
 .form-group select {
     width: 100%;
-    padding: 10px 12px;
-    border: 1px solid #CFE3D7;
-    border-radius: 10px;
+    padding: 9px 12px;
+    border: 1px solid #C6DDD0;
+    border-radius: 8px;
     font-family: inherit;
     font-size: 0.95rem;
-    background: #FCFDFC;
+    background-color: #FFFFFF;
 }
 
 .upload-box {
-    border: 2px dashed #B8E0C8;
-    border-radius: 14px;
-    padding: 16px;
+    border: 1px dashed #9AC7AE;
+    border-radius: 10px;
+    padding: 14px;
     text-align: center;
-    background-color: #F8FCF9;
+    background-color: #F9FCFA;
 }
 
 .upload-preview {
     max-width: 100%;
     max-height: 180px;
-    border-radius: 10px;
+    border-radius: 8px;
     margin-top: 10px;
     display: none;
     object-fit: cover;
 }
 
-/* ===== หน้า History: กล่องคะแนนและตาราง ===== */
+/* ===== หน้า History: คะแนนและตาราง ===== */
 .score-card {
     background-color: #E9F7EF;
-    border: 1px solid #CBEAD8;
-    border-radius: 18px;
-    padding: 24px;
+    border: 1px solid #C6E5D3;
+    border-radius: 12px;
+    padding: 20px;
     text-align: center;
-    margin-bottom: 24px;
+    margin-bottom: 20px;
 }
 
 .score-percent {
-    font-size: 2.6rem;
+    font-size: 2.4rem;
     font-weight: 600;
-    color: #2F6F4E;
-    margin: 6px 0;
+    color: #256041;
+    margin: 4px 0;
 }
 
 .table-box {
-    background: #FFFFFF;
-    border: 1px solid #E2EFE7;
-    border-radius: 16px;
-    overflow: hidden;
+    background-color: #FFFFFF;
+    border: 1px solid #D8E8DF;
+    border-radius: 12px;
+    overflow-x: auto;
 }
 
 table {
@@ -326,232 +303,199 @@ table {
 }
 
 th, td {
-    padding: 13px 16px;
+    padding: 12px 14px;
     text-align: left;
-    border-bottom: 1px solid #EEF5F0;
-    font-size: 0.93rem;
+    border-bottom: 1px solid #ECF4EF;
+    font-size: 0.92rem;
 }
 
 th {
     background-color: #EBF6EF;
-    color: #2F6F4E;
-    font-weight: 500;
+    color: #256041;
+    font-weight: 600;
 }
 
-/* ===== หัวข้อย่อย & กล่องข้อความว่าง ===== */
+/* ===== หัวข้อย่อยและข้อความว่าง ===== */
 .section-title {
     font-size: 1.15rem;
-    margin: 22px 0 12px;
-    color: #2F6F4E;
+    margin: 20px 0 10px;
+    color: #256041;
 }
 
 .empty-box {
-    background: #FFFFFF;
-    border: 1px solid #E2EFE7;
-    border-radius: 14px;
-    padding: 20px;
+    background-color: #FFFFFF;
+    border: 1px solid #D8E8DF;
+    border-radius: 10px;
+    padding: 18px;
     text-align: center;
-    color: #7A9385;
-    margin-bottom: 20px;
+    color: #6A8275;
+    margin-bottom: 18px;
 }
 
-/* ===== ส่วนท้ายเว็บ (Footer) ===== */
+/* ===== ส่วนท้ายเว็บ ===== */
 .footer {
     text-align: center;
-    padding: 20px;
-    margin-top: 40px;
-    border-top: 1px solid #E2EFE7;
-    color: #7A9385;
+    padding: 18px;
+    margin-top: 36px;
+    border-top: 1px solid #D8E8DF;
+    color: #6A8275;
     font-size: 0.85rem;
-    background: #FFFFFF;
+    background-color: #FFFFFF;
 }
 
-
-
-/* ===== Use Item Page =======  */
+/* ===== หน้า Use Item ===== */
 .use-page-wrap {
     max-width: 540px;
     margin: 0 auto;
 }
 
 .use-note-box {
-    background: #F6FAF7;
-    border: 1.5px solid #B8E0C8;
-    color: #2d4a39;
-    padding: 12px 16px;
-    border-radius: 16px;
+    background-color: #E9F7EF;
+    border: 1px solid #C6E5D3;
+    color: #254031;
+    padding: 12px 14px;
+    border-radius: 10px;
     font-size: 0.92rem;
-    margin-bottom: 18px;
+    margin-bottom: 16px;
 }
 
 .use-card {
-    background: #ffffff;
-    border: 1.5px solid #e6f2eb;
-    border-radius: 24px;
-    padding: 22px;
-    box-shadow: 0 8px 24px rgba(120, 165, 138, 0.08);
+    background-color: #FFFFFF;
+    border: 1px solid #D8E8DF;
+    border-radius: 12px;
+    padding: 20px;
 }
 
 .food-preview-row {
     display: flex;
     align-items: center;
-    gap: 16px;
-    background: #F6FAF7;
-    padding: 14px;
-    border-radius: 18px;
-    margin-bottom: 20px;
+    gap: 14px;
+    background-color: #F6FAF7;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 18px;
 }
 
-.food-preview-img {
-    width: 84px;
-    height: 84px;
-    border-radius: 16px;
+.food-preview-img,
+.food-preview-placeholder {
+    width: 80px;
+    height: 80px;
+    border-radius: 10px;
     object-fit: cover;
-    background: #e5f3ea;
+    background-color: #E5F3EA;
     flex-shrink: 0;
-    border: 1.5px solid #d2eadb;
+    border: 1px solid #D2EADB;
 }
 
 .food-preview-placeholder {
-    width: 84px;
-    height: 84px;
-    border-radius: 16px;
-    background: #e5f3ea;
-    color: #4c7c60;
+    color: #4C7C60;
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 0.85rem;
     font-weight: 500;
-    flex-shrink: 0;
 }
 
 .food-preview-title {
-    font-size: 1.15rem;
+    font-size: 1.1rem;
     font-weight: 600;
-    color: #1f3327;
-    margin: 0 0 4px 0;
+    color: #1F3327;
+    margin-bottom: 4px;
 }
 
 .food-preview-sub {
     font-size: 0.9rem;
-    color: #5b7365;
-    margin: 0;
+    color: #5B7365;
 }
 
 .use-section-label {
     display: block;
     font-size: 0.95rem;
     font-weight: 600;
-    color: #263d30;
-    margin-bottom: 10px;
+    margin-bottom: 8px;
 }
 
 .mode-options {
     display: flex;
     flex-direction: column;
-    gap: 10px;
-    margin-bottom: 18px;
+    gap: 8px;
+    margin-bottom: 16px;
 }
 
 .mode-option {
     display: flex;
     align-items: center;
-    gap: 12px;
-    padding: 12px 14px;
-    border: 1.5px solid #dcebe2;
-    border-radius: 16px;
-    background: #ffffff;
+    gap: 10px;
+    padding: 10px 12px;
+    border: 1px solid #DCEBE2;
+    border-radius: 8px;
+    background-color: #FFFFFF;
     cursor: pointer;
-    transition: all 0.2s ease;
-    width: auto;
-}
-
-.mode-option:hover {
-    background: #F6FAF7;
-    border-color: #9cd1b2;
 }
 
 .mode-option input[type="radio"] {
-    width: 18px;
-    height: 18px;
-    margin: 0;
-    accent-color: #5aa87c;
-    flex-shrink: 0;
-    cursor: pointer;
+    width: 16px;
+    height: 16px;
+    accent-color: #2F6F4E;
 }
 
 .mode-text {
     font-size: 0.95rem;
-    color: #263d30;
     line-height: 1.35;
 }
 
 .qty-box {
-    background: #F6FAF7;
-    padding: 14px;
-    border-radius: 16px;
-    margin-bottom: 20px;
+    background-color: #F6FAF7;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 18px;
 }
 
 .qty-box input[type="number"] {
     width: 100%;
-    box-sizing: border-box;
-    padding: 11px 14px;
-    border-radius: 12px;
-    border: 1.5px solid #cde3d6;
-    background: #ffffff;
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 1px solid #CDE3D6;
+    background-color: #FFFFFF;
     font-family: inherit;
-    font-size: 1rem;
-    color: #1f3327;
+    font-size: 0.95rem;
 }
 
 .use-actions {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 10px;
 }
 
 .btn-confirm-use {
     flex: 1;
-    background: #8fd1ab;
-    color: #183524;
+    background-color: #8FCFA9;
+    color: #1B432D;
     border: none;
-    border-radius: 14px;
-    padding: 12px 18px;
+    border-radius: 8px;
+    padding: 10px 16px;
     font-family: inherit;
-    font-size: 0.98rem;
+    font-size: 0.95rem;
     font-weight: 600;
     cursor: pointer;
-    transition: background 0.2s ease;
-}
-
-.btn-confirm-use:hover {
-    background: #79c499;
 }
 
 .btn-cancel-use {
-    padding: 12px 18px;
-    border-radius: 14px;
-    border: 1.5px solid #d6e4dc;
-    background: #ffffff;
-    color: #556b5e;
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: 1px solid #D6E4DC;
+    background-color: #FFFFFF;
+    color: #556B5E;
     text-decoration: none;
     font-size: 0.95rem;
-    font-weight: 500;
-    transition: all 0.2s ease;
-}
-
-.btn-cancel-use:hover {
-    background: #f3f7f5;
 }
 
 .alert-err {
-    background: #fff2f2;
-    border: 1px solid #f7c6c6;
-    color: #b42318;
-    padding: 10px 14px;
-    border-radius: 14px;
+    background-color: #FFF2F2;
+    border: 1px solid #F7C6C6;
+    color: #B42318;
+    padding: 10px 12px;
+    border-radius: 8px;
     margin-bottom: 14px;
     font-size: 0.9rem;
 }

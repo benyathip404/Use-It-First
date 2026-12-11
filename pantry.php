@@ -6,8 +6,8 @@ $search = $_GET['search'] ?? '';
 $cate = $_GET['category'] ?? '';
 $cate_name = [
     'dairy'     => 'Dairy ผลิตภัณฑ์นม',
-    'meet'   => 'Meat เนื้อสัตว์',
-    'vagatable' => 'Vegetables ผัก',
+    'meat'   => 'Meat เนื้อสัตว์',
+    'vegetable' => 'Vegetables ผัก',
     'fruit'     => 'Fruits ผลไม้',
     'drink'     => 'Drinks เครื่องดื่ม',
 ];
@@ -33,8 +33,8 @@ $result = mysqli_query($connect, $sql);
     <select name="category">
         <option value="">หมวดหมู่ทั้งหมด</option>
         <option value="dairy" <?= $cate == 'dairy' ? 'selected' : '' ?>>Dairy ผลิตภัณฑ์นม</option>
-        <option value="eggmeet" <?= $cate == 'meet' ? 'selected' : '' ?>>Meat เนื้อสัตว์</option>
-        <option value="vagatable" <?= $cate == 'vagatable' ? 'selected' : '' ?>>Vegetables ผัก</option>
+        <option value="meat" <?= $cate == 'meat' ? 'selected' : '' ?>>Meat เนื้อสัตว์</option>
+        <option value="vegetable" <?= $cate == 'vegetable' ? 'selected' : '' ?>>Vegetables ผัก</option>
         <option value="fruit" <?= $cate == 'fruit' ? 'selected' : '' ?>>Fruits ผลไม้</option>
         <option value="drink" <?= $cate == 'drink' ? 'selected' : '' ?>>Drinks เครื่องดื่ม</option>
     </select>
